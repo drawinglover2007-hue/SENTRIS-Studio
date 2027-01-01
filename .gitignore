@@ -1,0 +1,6 @@
+.env*
+node_modules/
+.vercel/
+.codex/
+public/forest21.js
+*.log

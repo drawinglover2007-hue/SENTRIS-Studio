@@ -1,0 +1,5 @@
+const fs=require('node:fs')
+const {buildForest,Sentris}=require('./public/engine.js')
+const trees=buildForest()
+if(trees.length!==Sentris.MODEL.trees)throw Error('Incomplete forest')
+fs.writeFileSync('public/forest21.js','window.SentrisForest21='+JSON.stringify(trees)+';')
